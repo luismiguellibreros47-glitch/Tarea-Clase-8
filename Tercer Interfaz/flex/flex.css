@@ -1,0 +1,50 @@
+.contgrande {
+    border: 1px solid black;
+    width: 98%;
+    margin: 10px auto;
+    padding: 10px;
+}
+.arriba {
+    border: 1px solid black;
+    padding: 20px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: flex-end; 
+}
+.menu-item {
+    margin-left: 20px;
+}
+.arriba23 {
+    display: flex;
+    justify-content: space-between; 
+    gap: 15px; 
+}
+.columna {
+    border: 1px solid black;
+    padding: 10px;
+}
+.lateral {
+    flex: 2; 
+}
+.centro {
+    flex: 5; 
+}
+.cuadro-img {
+    border: 1px solid black;
+    margin-bottom: 10px;
+}
+.cuadro-img img {
+    width: 100%;
+    display: block;
+}
+.texto-cuadro {
+    border: 1px solid black;
+    padding: 10px;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+.caja-video {
+    border: 1px solid black;
+    height: 300px;
+    margin-top: 10px;
+}

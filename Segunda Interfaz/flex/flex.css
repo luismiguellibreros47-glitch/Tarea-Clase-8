@@ -1,0 +1,44 @@
+.cont {
+    width: 95%;
+    margin: 20px auto;
+    border: 2px solid black;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.header {
+    border: 2px solid black;
+    height: 80px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 0 20px;
+}
+.menu {
+    margin-left: 20px;
+}
+.texto-grande {
+    border: 2px solid black;
+    padding: 15px;
+}
+.fila {
+    display: flex;
+    gap: 20px;
+}
+.caja {
+    flex: 1;
+    border: 2px solid black;
+    padding: 15px;
+    min-height: 300px;
+}
+.img {
+    border: 2px solid black;
+    width: 25%;
+    height: 250px;
+}
+.texto-abajo {
+    border: 2px solid black;
+    padding: 15px;
+    flex: 1;
+}
